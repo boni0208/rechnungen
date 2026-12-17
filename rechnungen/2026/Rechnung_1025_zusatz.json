@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "nr": "1025",
+ "datum": "2026-12-17",
+ "von": "2026-12-17",
+ "bis": "2026-12-17",
+ "empfaenger": {
+  "name": "Jesuthasan Rajaratnam Boniface",
+  "strasse": "Südringstrasse 44",
+  "plz_ort": "4563 Gerlafingen"
+ },
+ "gruppen": [
+  {
+   "bkp": "",
+   "titel": "Lieferung und fachgerechte Montage von insgesamt 11 Innentüren.",
+   "zeilen": [
+    {
+     "text": "Lieferung und fachgerechte Montage von insgesamt 11 Innentüren.",
+     "menge": 1.0,
+     "einheit": "pauschal",
+     "ansatz": 9840.0,
+     "bezug": "",
+     "unter": "1 Brandschutztür und 10 normale Innentüren\nKomplette Montage und Fertigstellung aller 11 Türen.\nMontage von 3 Spezialschlössern für die Duschräume.\nDie drei Spezialschlösser verfügen über eine Notentriegelung, sodass die Türen im Notfall auch von aussen ohne Schlüssel geöffnet werden können."
+    }
+   ]
+  }
+ ]
+}
